@@ -82,3 +82,51 @@ body {
     text-transform: uppercase;
     margin-bottom: 8px;
 }
+
+h1 {
+    font-size: 40px;
+    font-weight: 800;
+    color: #111111;
+    line-height: 1.1;
+    margin-bottom: 8px;
+}
+
+.artist {
+    font-size: 18px;
+    color: #24489C;
+    margin-bottom: 24px;
+}
+
+.description {
+    font-size: 15px;
+    color: #444444;
+    margin-bottom: 28px;
+    line-height: 1.6;
+}
+
+.price {
+    font-size: 22px;
+    font-weight: 800;
+    color: #111111;
+    margin-bottom: 24px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #24489C;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 2px;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: #24489C;
+}
+
+.tracklist-section {
+    padding-top: 40px;
+}
