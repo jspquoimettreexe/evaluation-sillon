@@ -131,6 +131,13 @@ h1 {
     padding-top: 40px;
 }
 
+.category-face {
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    width: 100%;
+}
+
 h2 {
     font-size: 24px;
     font-weight: 800;
